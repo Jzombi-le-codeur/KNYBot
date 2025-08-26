@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Kakushi (furtif)",
+    "id": 1406947338580131850,
+    "rang": 0
+  },
+  {
+    "name": "Oyokata (Chef de l'Arm\u00e9e des pourfendeurs)",
+    "id": 1406948295284101120,
+    "rang": 1
+  },
+  {
+    "name": "D\u00e9mon de base",
+    "id": 1409571040077680872,
+    "rang": [2, 5]
+  },
+  {
+    "name": "10.Mizunoto",
+    "id": 1406946762480160960,
+    "rang": [2, 3]
+  },
+  {
+    "name": "9.Mizunoe",
+    "id": 1406946819354791996,
+    "rang": [3, 4]
+  },
+  {
+    "name": "8.Kanoto",
+    "id": 1406946848312266752,
+    "rang": [4, 5]
+  },
+  {
+    "name": "7.Kanoe",
+    "id": 1406946875818381332,
+    "rang": [5, 6]
+  },
+  {
+    "name": "12.Kagen no Roku (6e Lune Inf\u00e9rieure)",
+    "id": 1407314241517649951,
+    "rang": 6
+  },
+  {
+    "name": "6.Tsuchinoto",
+    "id": 1406946918608928839,
+    "rang": [6, 7]
+  },
+  {
+    "name": "11.Kagen no Go (5e Lune Inf\u00e9rieure)",
+    "id": 1406944556725047368,
+    "rang": 7
+  },
+  {
+    "name": "5.Tsuchinoe",
+    "id": 1406946961432514631,
+    "rang": [7, 8]
+  },
+  {
+    "name": "10.Kagen No Shi (4e Lune Inf\u00e9rieure)",
+    "id": 1407314962313121813,
+    "rang": 8
+  },
+  {
+    "name": "4.Hinoto",
+    "id": 1406947001295179866,
+    "rang": [8, 9]
+  },
+  {
+    "name": "9.Kagen no San (3e Lune Inf\u00e9rieure)",
+    "id": 1407315174217486397,
+    "rang": 9
+  },
+  {
+    "name": "3.Hinoe",
+    "id": 1406947042147958809,
+    "rang": [9, 10]
+  },
+  {
+    "name": "8.Kagen no Ni (2e Lune Inf\u00e9rieure)",
+    "id": 1407316133186375761,
+    "rang": 10
+  },
+  {
+    "name": "2.Kinoto",
+    "id": 1406947062314045514,
+    "rang": [10, 11]
+  },
+  {
+    "name": "7.Kagen no Ichi (1ere Lune Inf\u00e9rieure)",
+    "id": 1407316182515716269,
+    "rang": 11
+  },
+  {
+    "name": "1.Kinoe",
+    "id": 1406947080077049918,
+    "rang": [11, 12]
+  },
+  {
+    "name": "Tsuguko (Successeur)",
+    "id": 1406947581153775778,
+    "rang": [9, 12]
+  },
+  {
+    "name": "Hashira (Pilliers)",
+    "id": 1406947635902021734,
+    "rang": [13, 17]
+  },
+  {
+    "name": "6.J\u014dgen no Roku (6e Lune Sup\u00e9rieure)",
+    "id": 1407316322211069992,
+    "rang": 12
+  },
+  {
+    "name": "5.J\u014dgen no Go (5e Lune Sup\u00e9rieure)",
+    "id": 1407316451022471168,
+    "rang": 13
+  },
+  {
+    "name": "4.J\u014dgen no Shi (4e Lune Sup\u00e9rieure)",
+    "id": 1407316483528196178,
+    "rang": 14
+  },
+  {
+    "name": "3.J\u014dgen no San(3e Lune Sup\u00e9rieure)",
+    "id": 1407316524917854290,
+    "rang": 15
+  },
+  {
+    "name": "2.J\u014dgen no Ni (2e Lune Sup\u00e9rieure)",
+    "id": 1407316612524019855,
+    "rang": 16
+  },
+  {
+    "name": "1.J\u014dgen no Ichi (1ere Lune Sup\u00e9rieure)",
+    "id": 1407316648528056411,
+    "rang": 17
+  },
+  {
+    "name": "Oni no Sou (Roi D\u00e9mon)",
+    "id": 1408814136447602859,
+    "rang": 88
+  }
+]
