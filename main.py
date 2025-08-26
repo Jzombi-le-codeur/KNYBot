@@ -151,9 +151,6 @@ async def fight(ctx: commands.Context, ennemy: discord.Member):
 
 @bot.event
 async def on_ready():
-    print("Lancement du serveur web")
-    keep_alive()
-    print("Serveur web lancé !")
     print(f"Connected as {bot.user}")
     try:
         synced = await bot.tree.sync()
@@ -163,4 +160,7 @@ async def on_ready():
         print(e)
 
 
+print("Lancement du serveur web")
+print("Serveur web lancé !")
+keep_alive()
 bot.run(token=token)
